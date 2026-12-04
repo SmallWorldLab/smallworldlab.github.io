@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 238 498 104" width="498" height="104" font-family="'Neue Haas Grotesk Display Pro','Helvetica Neue',Helvetica,Arial,sans-serif">
+<title>Small World Lab</title>
+<g fill="#1A1815" font-size="34" font-weight="500" text-anchor="middle">
+<text x="192" y="282">S</text><text x="234" y="282">W</text><text x="276" y="282">L</text>
+</g>
+<g transform="translate(0,580) scale(1,-1)" opacity="0.40">
+<g fill="#F76902" font-size="34" font-weight="500" text-anchor="middle">
+<text x="192" y="282">S</text><text x="234" y="282">W</text><text x="276" y="282">L</text>
+</g>
+</g>
+<g stroke="#F76902" stroke-linecap="round" fill="none">
+<line x1="130" y1="286" x2="172" y2="286" stroke-width="1.6"/>
+<line x1="130" y1="294" x2="172" y2="294" stroke-width="1.6"/>
+<line x1="133" y1="290" x2="169" y2="290" stroke-width="1.1" stroke-dasharray="8 5" opacity="0.85"/>
+<line x1="296" y1="286" x2="338" y2="286" stroke-width="1.6"/>
+<line x1="296" y1="294" x2="338" y2="294" stroke-width="1.6"/>
+<line x1="299" y1="290" x2="335" y2="290" stroke-width="1.1" stroke-dasharray="8 5" opacity="0.85"/>
+</g>
+<text x="386" y="296" fill="#1A1815" font-size="17" font-weight="500" letter-spacing="3">SMALL WORLD LAB</text>
+</svg>
